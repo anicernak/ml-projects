@@ -1,0 +1,7 @@
+# Datasets are not part of this repository
+data/
+*.csv
+*.npz
+
+__pycache__/
+.DS_Store
